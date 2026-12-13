@@ -70,6 +70,8 @@ Authorization is default-deny: a route without an explicit policy in `backend/ap
 
 `deploy/keycloak/easy-realm.json` defines the realm `easy`, the web client and three **development-only** users (`admin`/`admin`, `editor`/`editor`, `viewer`/`viewer`). Never use that file in production.
 
+> **Security note.** The three users have passwords equal to their usernames, and the file is committed to the repository, so anyone can read them. The same applies to the Keycloak bootstrap admin (`admin`/`admin`) in the command below. For any shared or production instance, create a separate realm: no preset users (or users with `"temporary": true` passwords), strong secrets passed through environment variables rather than committed, and the web client's redirect URIs and web origins restricted to your real hostnames.
+
 Run Keycloak without Docker (needs Java 21; the JRE under `~/fuseki` works):
 
 ```bash

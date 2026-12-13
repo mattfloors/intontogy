@@ -1,0 +1,313 @@
+{
+  "member": [
+    {
+      "assetnum": "P-101",
+      "description": "Feed pump 1, reactor feed",
+      "status": "OPERATING",
+      "siteid": "PLANT1",
+      "location": "PUMP-RM-200",
+      "parent": null,
+      "classstructureid": "1002",
+      "serialnum": "SN-48213",
+      "manufacturer": "Flowserve",
+      "installdate": "2018-03-14",
+      "priority": 2,
+      "assettype": "PUMP",
+      "assetspec": [
+        {
+          "assetattrid": "CASING",
+          "alnvalue": "Stainless steel 316"
+        },
+        {
+          "assetattrid": "FLOW",
+          "numvalue": 120
+        },
+        {
+          "assetattrid": "HEAD",
+          "numvalue": 45
+        },
+        {
+          "assetattrid": "POWER",
+          "numvalue": 22
+        }
+      ]
+    },
+    {
+      "assetnum": "P-102",
+      "description": "Feed pump 2 (standby)",
+      "status": "OPERATING",
+      "siteid": "PLANT1",
+      "location": "PUMP-RM-200",
+      "parent": null,
+      "classstructureid": "1002",
+      "serialnum": "SN-48214",
+      "manufacturer": "Flowserve",
+      "installdate": "2018-03-14",
+      "priority": 3,
+      "assettype": "PUMP",
+      "assetspec": [
+        {
+          "assetattrid": "CASING",
+          "alnvalue": "Stainless steel 316"
+        },
+        {
+          "assetattrid": "FLOW",
+          "numvalue": 120
+        },
+        {
+          "assetattrid": "HEAD",
+          "numvalue": 45
+        },
+        {
+          "assetattrid": "POWER",
+          "numvalue": 22
+        }
+      ]
+    },
+    {
+      "assetnum": "P-099",
+      "description": "Old feed pump (replaced)",
+      "status": "DECOMMISSIONED",
+      "siteid": "PLANT1",
+      "location": "PUMP-RM-200",
+      "parent": null,
+      "classstructureid": "1002",
+      "serialnum": "SN-11002",
+      "manufacturer": "Sulzer",
+      "installdate": "2004-06-01",
+      "priority": 5,
+      "assettype": "PUMP",
+      "assetspec": [
+        {
+          "assetattrid": "FLOW",
+          "numvalue": 90
+        },
+        {
+          "assetattrid": "POWER",
+          "numvalue": 15
+        }
+      ]
+    },
+    {
+      "assetnum": "P-301",
+      "description": "Solvent transfer pump",
+      "status": "OPERATING",
+      "siteid": "PLANT1",
+      "location": "TF-301",
+      "parent": null,
+      "classstructureid": "1002",
+      "serialnum": "SN-77120",
+      "manufacturer": "Grundfos",
+      "installdate": "2020-09-30",
+      "priority": 2,
+      "assettype": "PUMP",
+      "assetspec": [
+        {
+          "assetattrid": "CASING",
+          "alnvalue": "Cast iron"
+        },
+        {
+          "assetattrid": "FLOW",
+          "numvalue": 60
+        },
+        {
+          "assetattrid": "POWER",
+          "numvalue": 11
+        }
+      ]
+    },
+    {
+      "assetnum": "P-201",
+      "description": "Acid dosing pump",
+      "status": "OPERATING",
+      "siteid": "PLANT1",
+      "location": "PUMP-RM-200",
+      "parent": null,
+      "classstructureid": "1003",
+      "serialnum": "SN-30551",
+      "manufacturer": "ProMinent",
+      "installdate": "2021-01-20",
+      "priority": 1,
+      "assettype": "PUMP",
+      "assetspec": [
+        {
+          "assetattrid": "CAPACITY",
+          "numvalue": 35.5
+        },
+        {
+          "assetattrid": "STROKE",
+          "numvalue": 120
+        }
+      ]
+    },
+    {
+      "assetnum": "M-101",
+      "description": "Motor of feed pump 1",
+      "status": "OPERATING",
+      "siteid": "PLANT1",
+      "location": "PUMP-RM-200",
+      "parent": "P-101",
+      "classstructureid": null,
+      "serialnum": "SN-M-9001",
+      "manufacturer": "Siemens",
+      "installdate": "2018-03-14",
+      "priority": 2,
+      "assettype": "MOTOR",
+      "assetspec": []
+    },
+    {
+      "assetnum": "T-301",
+      "description": "Solvent storage tank",
+      "status": "OPERATING",
+      "siteid": "PLANT1",
+      "location": "TF-301",
+      "parent": null,
+      "classstructureid": "1011",
+      "serialnum": "SN-T-0301",
+      "manufacturer": "Local fabricator",
+      "installdate": "2012-05-02",
+      "priority": 2,
+      "assettype": "VESSEL",
+      "assetspec": [
+        {
+          "assetattrid": "TANKMAT",
+          "alnvalue": "Carbon steel"
+        },
+        {
+          "assetattrid": "VOLUME",
+          "numvalue": 250
+        },
+        {
+          "assetattrid": "DESPRESS",
+          "numvalue": 2.5
+        }
+      ]
+    },
+    {
+      "assetnum": "T-302",
+      "description": "Process water tank",
+      "status": "OPERATING",
+      "siteid": "PLANT1",
+      "location": "TF-301",
+      "parent": null,
+      "classstructureid": "1011",
+      "serialnum": "SN-T-0302",
+      "manufacturer": "Local fabricator",
+      "installdate": "2012-05-02",
+      "priority": 3,
+      "assettype": "VESSEL",
+      "assetspec": [
+        {
+          "assetattrid": "TANKMAT",
+          "alnvalue": "Stainless steel 304"
+        },
+        {
+          "assetattrid": "VOLUME",
+          "numvalue": 100
+        },
+        {
+          "assetattrid": "DESPRESS",
+          "numvalue": 1.5
+        }
+      ]
+    },
+    {
+      "assetnum": "R-100",
+      "description": "Reactor R-100",
+      "status": "OPERATING",
+      "siteid": "PLANT1",
+      "location": "R-100",
+      "parent": null,
+      "classstructureid": null,
+      "serialnum": "SN-R-0100",
+      "manufacturer": "Pfaudler",
+      "installdate": "2010-11-11",
+      "priority": 1,
+      "assettype": "PROCESS",
+      "assetspec": []
+    },
+    {
+      "assetnum": "AG-100",
+      "description": "Reactor agitator",
+      "status": "OPERATING",
+      "siteid": "PLANT1",
+      "location": "R-100",
+      "parent": "R-100",
+      "classstructureid": null,
+      "serialnum": "SN-AG-77",
+      "manufacturer": "Pfaudler",
+      "installdate": "2010-11-11",
+      "priority": 2,
+      "assettype": "PROCESS",
+      "assetspec": []
+    },
+    {
+      "assetnum": "E-101",
+      "description": "Reactor jacket heat exchanger",
+      "status": "OPERATING",
+      "siteid": "PLANT1",
+      "location": "R-100",
+      "parent": "R-100",
+      "classstructureid": "1030",
+      "serialnum": "SN-HX-410",
+      "manufacturer": "Alfa Laval",
+      "installdate": "2015-02-18",
+      "priority": 2,
+      "assettype": "PROCESS",
+      "assetspec": [
+        {
+          "assetattrid": "HXAREA",
+          "numvalue": 18.4
+        }
+      ]
+    },
+    {
+      "assetnum": "V-101",
+      "description": "Reactor temperature control valve",
+      "status": "OPERATING",
+      "siteid": "PLANT1",
+      "location": "R-100",
+      "parent": null,
+      "classstructureid": "1021",
+      "serialnum": "SN-V-5510",
+      "manufacturer": "Fisher",
+      "installdate": "2015-02-18",
+      "priority": 2,
+      "assettype": "VALVE",
+      "assetspec": [
+        {
+          "assetattrid": "CV",
+          "numvalue": 32
+        },
+        {
+          "assetattrid": "SIZE",
+          "numvalue": 2
+        }
+      ]
+    },
+    {
+      "assetnum": "V-102",
+      "description": "Feed line control valve",
+      "status": "OPERATING",
+      "siteid": "PLANT1",
+      "location": "PUMP-RM-200",
+      "parent": null,
+      "classstructureid": "1021",
+      "serialnum": "SN-V-5511",
+      "manufacturer": "Fisher",
+      "installdate": "2018-03-14",
+      "priority": 3,
+      "assettype": "VALVE",
+      "assetspec": [
+        {
+          "assetattrid": "CV",
+          "numvalue": 48
+        },
+        {
+          "assetattrid": "SIZE",
+          "numvalue": 3
+        }
+      ]
+    }
+  ]
+}

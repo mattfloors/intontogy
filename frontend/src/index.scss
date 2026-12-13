@@ -1,0 +1,35 @@
+@use '@carbon/react';
+
+body {
+  margin: 0;
+}
+
+.page {
+  padding: 5rem 2rem 2rem;
+  max-width: 80rem;
+}
+
+.stack > * + * {
+  margin-top: 1rem;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: minmax(16rem, 1fr) 2fr;
+  gap: 2rem;
+}
+
+.actions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 0.25rem 0;
+}

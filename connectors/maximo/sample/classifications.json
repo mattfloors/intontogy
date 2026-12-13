@@ -1,0 +1,147 @@
+{
+  "member": [
+    {
+      "classstructureid": "1001",
+      "classificationid": "PUMP",
+      "description": "Pump",
+      "parent": null,
+      "hierarchypath": "PUMP",
+      "classspec": [
+        {
+          "assetattrid": "CASING",
+          "description": "Casing material",
+          "datatype": "ALN",
+          "measureunitid": null
+        }
+      ]
+    },
+    {
+      "classstructureid": "1002",
+      "classificationid": "CENTRIFUGAL",
+      "description": "Centrifugal pump",
+      "parent": "1001",
+      "hierarchypath": "PUMP/CENTRIFUGAL",
+      "classspec": [
+        {
+          "assetattrid": "FLOW",
+          "description": "Rated flow",
+          "datatype": "NUMERIC",
+          "measureunitid": "m3/h"
+        },
+        {
+          "assetattrid": "HEAD",
+          "description": "Rated head",
+          "datatype": "NUMERIC",
+          "measureunitid": "m"
+        },
+        {
+          "assetattrid": "POWER",
+          "description": "Rated power",
+          "datatype": "NUMERIC",
+          "measureunitid": "kW"
+        }
+      ]
+    },
+    {
+      "classstructureid": "1003",
+      "classificationid": "DOSING",
+      "description": "Dosing pump",
+      "parent": "1001",
+      "hierarchypath": "PUMP/DOSING",
+      "classspec": [
+        {
+          "assetattrid": "CAPACITY",
+          "description": "Capacity",
+          "datatype": "NUMERIC",
+          "measureunitid": "l/h"
+        },
+        {
+          "assetattrid": "STROKE",
+          "description": "Stroke rate",
+          "datatype": "NUMERIC",
+          "measureunitid": "1/min"
+        }
+      ]
+    },
+    {
+      "classstructureid": "1010",
+      "classificationid": "TANK",
+      "description": "Tank",
+      "parent": null,
+      "hierarchypath": "TANK",
+      "classspec": [
+        {
+          "assetattrid": "TANKMAT",
+          "description": "Tank material",
+          "datatype": "ALN",
+          "measureunitid": null
+        },
+        {
+          "assetattrid": "VOLUME",
+          "description": "Volume",
+          "datatype": "NUMERIC",
+          "measureunitid": "m3"
+        }
+      ]
+    },
+    {
+      "classstructureid": "1011",
+      "classificationid": "STORAGE",
+      "description": "Storage tank",
+      "parent": "1010",
+      "hierarchypath": "TANK/STORAGE",
+      "classspec": [
+        {
+          "assetattrid": "DESPRESS",
+          "description": "Design pressure",
+          "datatype": "NUMERIC",
+          "measureunitid": "bar"
+        }
+      ]
+    },
+    {
+      "classstructureid": "1020",
+      "classificationid": "VALVE",
+      "description": "Valve",
+      "parent": null,
+      "hierarchypath": "VALVE",
+      "classspec": []
+    },
+    {
+      "classstructureid": "1021",
+      "classificationid": "CONTROL",
+      "description": "Control valve",
+      "parent": "1020",
+      "hierarchypath": "VALVE/CONTROL",
+      "classspec": [
+        {
+          "assetattrid": "CV",
+          "description": "Flow coefficient (Cv)",
+          "datatype": "NUMERIC",
+          "measureunitid": null
+        },
+        {
+          "assetattrid": "SIZE",
+          "description": "Nominal size",
+          "datatype": "NUMERIC",
+          "measureunitid": "in"
+        }
+      ]
+    },
+    {
+      "classstructureid": "1030",
+      "classificationid": "HX",
+      "description": "Heat exchanger",
+      "parent": null,
+      "hierarchypath": "HX",
+      "classspec": [
+        {
+          "assetattrid": "HXAREA",
+          "description": "Heat transfer area",
+          "datatype": "NUMERIC",
+          "measureunitid": "m2"
+        }
+      ]
+    }
+  ]
+}

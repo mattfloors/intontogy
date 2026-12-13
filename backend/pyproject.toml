@@ -1,0 +1,33 @@
+[project]
+name = "easy-backend"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.30",
+  "rdflib>=7.0",
+  "pyshacl>=0.26",
+  "httpx>=0.27",
+  "pyjwt[crypto]>=2.8",
+  "openpyxl>=3.1",
+  "defusedxml>=0.7",  # openpyxl uses it to refuse malicious XML in uploaded workbooks
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = [
+  "ignore::DeprecationWarning:rdflib",
+  "ignore::DeprecationWarning:starlette",
+  "ignore::DeprecationWarning:fastapi",
+  "ignore:Parsing weird boolean:UserWarning",  # tests feed bad booleans on purpose
+]

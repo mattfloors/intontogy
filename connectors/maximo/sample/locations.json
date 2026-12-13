@@ -1,0 +1,60 @@
+{
+  "member": [
+    {
+      "location": "PLANT",
+      "description": "Fictitious chemical plant",
+      "type": "SITE",
+      "status": "OPERATING",
+      "siteid": "PLANT1",
+      "parent": null
+    },
+    {
+      "location": "AREA-100",
+      "description": "Reactor hall",
+      "type": "OPERATING",
+      "status": "OPERATING",
+      "siteid": "PLANT1",
+      "parent": "PLANT"
+    },
+    {
+      "location": "AREA-200",
+      "description": "Utilities",
+      "type": "OPERATING",
+      "status": "OPERATING",
+      "siteid": "PLANT1",
+      "parent": "PLANT"
+    },
+    {
+      "location": "AREA-300",
+      "description": "Tank farm",
+      "type": "OPERATING",
+      "status": "OPERATING",
+      "siteid": "PLANT1",
+      "parent": "PLANT"
+    },
+    {
+      "location": "R-100",
+      "description": "Reactor unit 100",
+      "type": "OPERATING",
+      "status": "OPERATING",
+      "siteid": "PLANT1",
+      "parent": "AREA-100"
+    },
+    {
+      "location": "PUMP-RM-200",
+      "description": "Pump room",
+      "type": "OPERATING",
+      "status": "OPERATING",
+      "siteid": "PLANT1",
+      "parent": "AREA-200"
+    },
+    {
+      "location": "TF-301",
+      "description": "Tank farm bund A",
+      "type": "OPERATING",
+      "status": "OPERATING",
+      "siteid": "PLANT1",
+      "parent": "AREA-300"
+    }
+  ]
+}
